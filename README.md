@@ -6,7 +6,7 @@
 
 - Python 3.11, FastAPI, SQLAlchemy 2.0, PostgreSQL 16
 - Alembic (миграции), JWT (python-jose), bcrypt (passlib)
-- Docker Compose, pytest
+- Docker Compose, pytest.
 
 ## Возможности
 
