@@ -32,8 +32,12 @@
 
 ## Запуск
 
-```bash
-cp .env.example .env
+## Запуск
+
+1. Установите зависимости: `pip install -r requirements.txt`
+2. Поднимите БД: `docker compose up -d`
+3. Запустите приложение: `uvicorn app.main:app --reload`
+
 # отредактируй .env — задай SECRET_KEY
 #   python -c "import secrets; print(secrets.token_hex(32))"
 
